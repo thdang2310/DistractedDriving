@@ -46,8 +46,8 @@ Bash
 pip install -r requirements.txt
 5. Hướng dẫn chạy chương trình
 Sau khi kích hoạt môi trường ảo và cài đặt đầy đủ thư viện, khởi chạy ứng dụng bằng lệnh:
-
 Bash
+
 python src/main.py
 Khi khởi động:
 
