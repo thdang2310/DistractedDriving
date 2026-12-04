@@ -32,8 +32,7 @@ Hệ thống giám sát trạng thái mất tập trung của tài xế là ứn
 ---
 
 ## 4. Hướng dẫn cài đặt thư viện
-
-### Bước 1: Tải mã nguồn về máy
+Bước 1 : Tải mã nguồn về máy
 ```bash
 git clone [https://github.com/thdang2310/DistractedDriving.git](https://github.com/thdang2310/DistractedDriving.git)
 cd DistractedDriving
